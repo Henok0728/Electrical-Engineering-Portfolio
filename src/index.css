@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   THEME VARIABLES (Edit colors and fonts here)
+   Values use RGB triplets so Tailwind opacity modifiers (e.g. bg-accent/15) work.
+   ========================================================================== */
+:root {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Light Theme Palette: Crisp lab-paper white + deep slate ink + electric cyan/amber */
+  --color-bg: 246 248 252;
+  --color-surface: 255 255 255;
+  --color-surface-elevated: 238 243 250;
+  --color-text: 15 23 42;
+  --color-muted: 71 85 105;
+  --color-accent: 2 132 199;
+  --color-accent-secondary: 217 119 6;
+  --color-border: 203 213 225;
+
+  --grid-line: rgba(15, 23, 42, 0.055);
+  --grid-dot: rgba(2, 132, 199, 0.18);
+}
+
+.dark {
+  /* Dark Theme Palette: Deep navy-black PCB base + glowing electric cyan & amber */
+  --color-bg: 7 12 24;
+  --color-surface: 13 21 38;
+  --color-surface-elevated: 20 31 54;
+  --color-text: 241 245 249;
+  --color-muted: 148 163 184;
+  --color-accent: 34 211 238;
+  --color-accent-secondary: 245 158 11;
+  --color-border: 34 49 79;
+
+  --grid-line: rgba(56, 189, 248, 0.06);
+  --grid-dot: rgba(34, 211, 238, 0.22);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: rgb(var(--color-bg));
+    color: rgb(var(--color-text));
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  /* High-contrast accessible keyboard focus ring */
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-accent));
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle engineering PCB / blueprint grid background */
+.pcb-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.pcb-dots {
+  background-image: radial-gradient(circle, var(--grid-dot) 1.25px, transparent 1.25px);
+  background-size: 28px 28px;
+}
+
+/* Glowing horizontal trace divider */
+.trace-line {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgb(var(--color-accent) / 0.55) 25%,
+    rgb(var(--color-accent-secondary) / 0.55) 75%,
+    transparent 100%
+  );
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
