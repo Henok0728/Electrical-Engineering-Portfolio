@@ -53,58 +53,124 @@ export const heroContent = {
 };
 
 export const overviewContent = {
-  eyebrow: '01 / Department Overview',
+  eyebrow: '01 / Mission Overview',
   title: 'What Is Electrical & Computer Engineering?',
   subtitle:
-    'A clear guide for prospective and current students wondering how electricity, hardware, and software come together.',
+    'A clear mission briefing for prospective and current students exploring how electricity, silicon hardware, and intelligent software unite to shape the modern world.',
+  telemetryTag: 'TELEMETRY // ECE-OVERVIEW-01',
+  telemetryStatus: '5 STREAMS ONLINE',
+  pillarsHeading: 'Core Mission Pillars',
+  pillarsSubheading: 'Select a module to inspect how ECE works from fundamental physics to career launch.',
+  visualizerLabels: {
+    systemBridge: 'SIGNAL & ENERGY ARCHITECTURE',
+    orbitalImpact: 'GLOBAL INFRASTRUCTURE & SPACE LINKS',
+    trajectory: '5-YEAR MISSION TRAJECTORY',
+  },
 
   cards: [
     {
       id: 'what-is-ece',
+      code: 'MODULE 01',
       icon: 'Lightbulb',
       title: 'The Big Picture',
+      metricLabel: 'Core Synthesis',
+      metricValue: 'Energy · Silicon · Code',
+      visualType: 'system-bridge',
       body: 'Electrical and Computer Engineering (ECE) is the study of how energy, signals, and digital information are generated, processed, and controlled. It bridges physical hardware—like circuits, motors, sensors, and microchips—with intelligent software that makes devices fast, safe, and responsive.',
+      highlights: [
+        'Turns raw physics and mathematics into working physical hardware',
+        'Connects high-power energy systems with nanoscale digital processors',
+        'Equips you to design both the physical board and the code running on it',
+      ],
     },
     {
       id: 'why-it-matters',
+      code: 'MODULE 02',
       icon: 'Globe',
       title: 'Why It Matters Today',
+      metricLabel: 'Global Frontier',
+      metricValue: 'Clean Grid · AI · Space',
+      visualType: 'orbital-impact',
       body: 'Clean power grids, smartphones, medical imaging scanners, electric vehicles, satellite communications, and modern AI data centers all depend on ECE engineers. Choosing this field puts you at the center of the technologies shaping sustainability, healthcare, and computing.',
+      highlights: [
+        'Powers decarbonization through solar microgrids and EV drivetrains',
+        'Enables next-generation 5G/6G, satellite telemetry, and medical diagnostics',
+        'Builds the custom silicon and edge hardware driving modern AI',
+      ],
     },
     {
       id: 'what-graduates-do',
+      code: 'MODULE 03',
       icon: 'Wrench',
       title: 'What Our Graduates Do',
+      metricLabel: 'Degree Arc',
+      metricValue: 'Core Y1–3 → Stream Y4–5',
+      visualType: 'trajectory',
       body: 'During your first three years you build a shared foundation in math, physics, circuits, coding, and signals. In years four and five you specialize in one of five streams—designing hardware prototypes, simulating power grids, writing embedded firmware, or automating industrial plants.',
+      highlights: [
+        'Years 1–3 establish universal fluency across circuits, code, and signals',
+        'Years 4–5 unlock deep specialization in one of five engineering streams',
+        'Senior capstone teams build and test real hardware/software prototypes',
+      ],
+    },
+  ],
+
+  trajectoryTitle: 'Flight Plan: From First-Year Entry to Engineering Launch',
+  trajectory: [
+    {
+      phase: 'STAGE 01',
+      window: 'Years 1 – 2',
+      title: 'Foundations & Lab Fluency',
+      summary: 'Calculus, physics, C/Python programming, DC/AC circuits, and digital logic.',
+    },
+    {
+      phase: 'STAGE 02',
+      window: 'Year 3',
+      title: 'Core Systems & Stream Discovery',
+      summary: 'Microprocessors, DSP, electromagnetics, control theory, and junior design lab.',
+    },
+    {
+      phase: 'STAGE 03',
+      window: 'Year 4',
+      title: 'Stream Specialization',
+      summary: 'Enter Power, Microelectronics, Comms, Computer, or Industrial Control tracks.',
+    },
+    {
+      phase: 'STAGE 04',
+      window: 'Year 5',
+      title: 'Senior Capstone & Launch',
+      summary: 'Advanced electives, year-long hardware/software capstone, and career placement.',
     },
   ],
 
   careerBlock: {
-    title: 'Where an ECE Degree Can Take You',
+    title: 'Mission Destinations: Where an ECE Degree Takes You',
     description:
-      'ECE graduates work across energy utilities, semiconductor companies, telecom operators, robotics firms, software engineering teams, and research labs.',
+      'ECE graduates lead projects across renewable energy utilities, aerospace & satellite teams, semiconductor foundries, telecom networks, robotics labs, and software engineering organizations.',
     paths: [
-      'Power Grid & Renewable Energy Engineer',
-      'VLSI & Chip Design Engineer',
-      'Embedded Systems & Firmware Developer',
-      'RF & Wireless Network Architect',
-      'Computer Hardware & Systems Engineer',
-      'Industrial Automation & Robotics Engineer',
-      'Control Systems & Mechatronics Specialist',
-      'Hardware-Software R&D Researcher',
+      { role: 'Power Grid & Renewable Energy Engineer', sector: 'ENERGY' },
+      { role: 'VLSI & Chip Design Engineer', sector: 'SILICON' },
+      { role: 'Embedded Systems & Firmware Developer', sector: 'EMBEDDED' },
+      { role: 'RF & Wireless Network Architect', sector: 'TELECOM' },
+      { role: 'Computer Hardware & Systems Engineer', sector: 'COMPUTE' },
+      { role: 'Industrial Automation & Robotics Engineer', sector: 'ROBOTICS' },
+      { role: 'Control Systems & Mechatronics Specialist', sector: 'CONTROL' },
+      { role: 'Hardware-Software R&D Researcher', sector: 'AEROSPACE / R&D' },
     ],
   },
 
   stats: [
     {
       id: 'years',
+      code: 'DUR-01',
       target: 5,
-      suffix: ' Yrs',
+      suffix: ' YRS',
       label: 'Structured Degree Path',
       detail: '10 semesters from core science to senior capstone',
     },
     {
       id: 'streams',
+      code: 'TRK-02',
       target: 5,
       suffix: '',
       label: 'Specialized Streams',
@@ -112,6 +178,7 @@ export const overviewContent = {
     },
     {
       id: 'labs',
+      code: 'LAB-03',
       target: 18,
       suffix: '+',
       label: 'Teaching & Research Labs',
@@ -119,6 +186,7 @@ export const overviewContent = {
     },
     {
       id: 'placement',
+      code: 'OUT-04',
       target: 94,
       suffix: '%',
       label: 'Graduate Placement',
